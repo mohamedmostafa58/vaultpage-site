@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VaultPage for Confluence — Encrypted Secrets &amp; Password Vault for Runbooks</title>
+  <meta name="description" content="Stop pasting passwords, API keys, and .env credentials in plaintext Confluence pages. Embed AES-256-GCM encrypted runbook secrets and burn-after-reading passwords with SOC2/ISO 27001 audit trails. 100% Runs on Atlassian." />
+  <meta name="keywords" content="encrypted secrets confluence, password vault confluence, confluence runbook secrets, burn after reading confluence, secure notes confluence, SOC2 audit confluence, AES-256-GCM confluence macro, Runs on Atlassian" />
+  <meta property="og:title" content="VaultPage — Encrypted Secrets &amp; Password Vault for Confluence" />
+  <meta property="og:description" content="AES-256-GCM page-bound encrypted runbook secrets, one-time burn-after-reading passwords, and SOC2 CSV audit trails inside Confluence. 100% Runs on Atlassian." />
+  <meta property="og:type" content="website" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; max-width: 880px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; background: #ffffff; }
+    .badge { display: inline-block; background: #ecfeff; color: #0e7490; border: 1px solid #a5f3fc; font-weight: 600; padding: 4px 10px; border-radius: 999px; font-size: 13px; margin-right: 8px; margin-bottom: 8px; }
+    .badge-green { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    h1 { font-size: 38px; margin: 12px 0; line-height: 1.2; color: #0f172a; }
+    h2 { margin-top: 40px; font-size: 24px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; color: #0f172a; }
+    .hero-sub { font-size: 18px; color: #475569; max-width: 740px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 28px 0; }
+    .card { border: 1px solid #cbd5e1; border-radius: 10px; padding: 20px; background: #f8fafc; }
+    .card h3 { margin-top: 0; font-size: 17px; color: #0f172a; }
+    .pricing-box { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 10px; padding: 24px; margin: 20px 0; }
+    .faq dt { font-weight: 700; margin-top: 16px; color: #0f172a; }
+    .faq dd { margin: 4px 0 0 0; color: #475569; }
+    a { color: #0e7490; }
+    footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <div>
+    <span class="badge badge-green">Runs on Atlassian</span>
+    <span class="badge">AES-256-GCM Page-Bound Encryption</span>
+    <span class="badge">Runbook &amp; Burn-After-Reading Modes</span>
+    <span class="badge">SOC2 &amp; ISO 27001 Ready</span>
+  </div>
+
+  <h1>VaultPage for Confluence</h1>
+  <p class="hero-sub">Stop leaving database passwords, API keys, and on-call credentials in plaintext Confluence page history. Embed AES-256-GCM encrypted runbook secrets and self-destructing passwords directly inside Confluence pages — 100% hosted inside Atlassian Cloud.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Runbook Mode &amp; Burn-After-Reading</h3>
+      <p>Store reusable runbook credentials with 7d, 30d, 90d, or 365d auto-expiry — or create one-time secrets that permanently shred after 1, 3, or 5 views.</p>
+    </div>
+    <div class="card">
+      <h3>100% Runs on Atlassian</h3>
+      <p>Built natively on Atlassian Forge with zero external egress URLs and zero third-party databases. Your secrets never leave Atlassian Cloud.</p>
+    </div>
+    <div class="card">
+      <h3>Page-Bound AAD &amp; Passphrase Lock</h3>
+      <p>Every secret is encrypted with AES-256-GCM bound to <code>secretId|pageId</code>, live Confluence page permissions, optional single-user locking, and scrypt passphrase derivation.</p>
+    </div>
+    <div class="card">
+      <h3>Global Audit Console &amp; SOC2 CSV</h3>
+      <p>Track every CREATED, VIEWED, SHREDDED, REVOKED, EXPIRED, and DENIED event with emergency Force Shred and 1-click SOC2 / ISO 27001 CSV export.</p>
+    </div>
+  </div>
+
+  <h2>Simple, Transparent Pricing</h2>
+  <div class="pricing-box">
+    <ul>
+      <li><strong>Up to 10 users:</strong> <strong>FREE ($0/month)</strong> — ideal for small engineering and IT teams</li>
+      <li><strong>11–100 users:</strong> $1.94 / user / month (up to $194/mo)</li>
+      <li><strong>101–250 users:</strong> $1.64 / user / month (up to $440/mo)</li>
+      <li><strong>251–1,000 users:</strong> $1.37 / user / month</li>
+      <li><strong>1,001+ users:</strong> Volume enterprise pricing (annual billing = 2 months free)</li>
+    </ul>
+    <p>All billing, renewals, and invoices are handled directly through the Atlassian Marketplace.</p>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+  <dl class="faq">
+    <dt>Are plaintext secrets ever stored in Confluence page history or revisions?</dt>
+    <dd>No. Plaintext secrets are never written into Confluence page body storage or page revision history. Ciphertext is double-encrypted with AES-256-GCM and stored inside Atlassian Forge&apos;s isolated Secret Store.</dd>
+
+    <dt>Does VaultPage ever transmit our secrets to an external server?</dt>
+    <dd>No. VaultPage is a 100% native Atlassian Forge app with zero external egress permissions, making it eligible for Atlassian&apos;s Runs on Atlassian program.</dd>
+
+    <dt>How are Confluence page and space restrictions enforced?</dt>
+    <dd>Every macro call verifies live Confluence page read access via Atlassian&apos;s <code>api.asUser()</code> against Confluence REST API v2, plus optional single-user restriction and scrypt passphrase locks.</dd>
+  </dl>
+
+  <h2>Fast Founder Support</h2>
+  <p>Have a question, security questionnaire, or feature request? Email us at <a href="mailto:mohamedmostafa58113@gmail.com">mohamedmostafa58113@gmail.com</a> (typical response time: under 12 hours).</p>
+
+  <footer>
+    <a href="./privacy.html">Privacy Policy</a> &middot;
+    <a href="./terms.html">Terms of Service (EULA)</a> &middot;
+    &copy; VaultTicket Security Apps
+  </footer>
+</body>
+</html>

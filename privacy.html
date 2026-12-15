@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — VaultPage for Confluence</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; max-width: 780px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; }
+    a { color: #0e7490; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">&larr; Back to VaultPage</a></p>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective Date:</strong> December 15, 2026</p>
+
+  <h2>1. Zero External Data Transmission (&ldquo;Runs on Atlassian&rdquo;)</h2>
+  <p>VaultPage for Confluence is built 100% natively on the Atlassian Forge platform. All app code, encrypted secrets, metadata, and audit logs are processed and stored exclusively within Atlassian Cloud infrastructure. VaultPage configures zero external egress URLs and never transmits, copies, or stores customer data on external or third-party servers.</p>
+
+  <h2>2. Data Stored Inside Your Atlassian Instance</h2>
+  <ul>
+    <li><strong>Encrypted Secret Payloads:</strong> Double-encrypted using AES-256-GCM with per-secret random salt, 96-bit IV, page-bound AAD (<code>secretId|pageId</code>), and optional scrypt passphrase derivation, stored inside Forge&apos;s isolated encrypted secret store with storage-layer TTL expiration.</li>
+    <li><strong>Secret Metadata &amp; Audit Logs:</strong> Labels, Confluence page IDs and titles, Atlassian account IDs, timestamps, and immutable action types (<code>CREATED</code>, <code>VIEWED</code>, <code>SHREDDED</code>, <code>REVOKED</code>, <code>EXPIRED</code>, <code>DENIED</code>). Plaintext secrets are never written to audit logs or Confluence page revisions.</li>
+  </ul>
+
+  <h2>3. Data Retention &amp; Deletion</h2>
+  <p>Encrypted secret payloads are permanently deleted immediately upon reaching their view limit, manual or admin Force Shred, or TTL expiration. Uninstalling VaultPage removes access to app storage per Atlassian Cloud retention policies.</p>
+
+  <h2>4. Contact</h2>
+  <p>For privacy inquiries, DPA questions, or security reviews, contact <a href="mailto:mohamedmostafa58113@gmail.com">mohamedmostafa58113@gmail.com</a>.</p>
+</body>
+</html>
